@@ -10,4 +10,4 @@ The way this plugin stores data is fundamentally different from MultiVerse-Inven
 
 ## Commands
 
-## Permissions
+## [Permissions](https://github.com/Gnat008/PerWorldInventory/wiki/Permissions)
