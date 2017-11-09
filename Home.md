@@ -8,6 +8,6 @@ The way this plugin stores data is fundamentally different from MultiVerse-Inven
 ## [Configuration](https://github.com/Gnat008/PerWorldInventory/wiki/Configuration)
 ### [Default Configuration](https://github.com/Gnat008/PerWorldInventory/wiki/Default-Configuration)
 
-## Commands
+## [Commands](https://github.com/Gnat008/PerWorldInventory/wiki/Commands)
 
 ## [Permissions](https://github.com/Gnat008/PerWorldInventory/wiki/Permissions)
