@@ -3,8 +3,10 @@ If you are a developer and want to use the API methods, you first must create a 
 ```java
 PerWorldInventory pwi = (PerWorldInventory) Bukkit.getServer().getPluginManager().getPlugin("PerWorldInventory");
 PerWorldInventoryAPI api = pwi.getAPI();
+```
 From there, just call what method you want from the API, for example:
-Code (Text):
+
+```java
 boolean canShare = api.canWorldsShare("world", "anotherWorld");
 ```
 
