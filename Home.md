@@ -21,8 +21,8 @@ The way this plugin stores data is fundamentally different from MultiVerse-Inven
 
 
 
-Support
+### Support
 If you have an issue, please go here, or send me a private message here on Spigot.
 
-Metrics
+### Metrics
 For my own curiosity's sake, I decided to implement bStats. As always, nothing identifying anything or any server is sent. For more information, look here. This can be disabled in the config file.
